@@ -1,16 +1,17 @@
 {
   "banner_enabled": true,
   "splash_interstitial_enabled": true,
-  "latest_version_code": 11,
+  "latest_version_code": 12,
   "latest_version_name": "1.1.0",
   "min_version_code": 1,
   "mandatory": false,
   "update_title": "Nova atualização do GTA VI Mapa",
-  "update_message": "Chegou uma nova versão com melhorias de desempenho, novos pontos em Leonida e correções.",
+  "update_message": "Chegou a nova versão com atualização automática no app, notificações push e melhorias em Leonida.",
   "changelog": [
-    "Adicionado Maibatsu '97 Penumbra FF (Carro do Brian) em Vespucci Island",
-    "Correção do filtro de categorias no menu lateral",
-    "Melhorias nos anúncios e notificações"
+    "Tela de atualização com download e instalação automática no aparelho",
+    "Correção para os anúncios não sobreporem a tela de atualização",
+    "Suporte a notificações push OneSignal + Firebase",
+    "Adicionado Maibatsu '97 Penumbra FF (Carro do Brian) em Vespucci Island"
   ],
-  "download_url": "https://SEU_LINK_DIRETO_AQUI/gta6-mapa.apk"
+  "download_url": "https://github.com/Glaycon/lnd-meta-7492/releases/latest/download/gta6-mapa.apk"
 }
