@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA VI Mapa — Download Android (APK)</title>
+  <style>
+    :root {
+      --bg-1: #090d16;
+      --bg-2: #131932;
+      --bg-3: #231034;
+      --surface: rgba(19, 26, 42, 0.92);
+      --border: #273452;
+      --cyan: #00e5ff;
+      --magenta: #ff4fd8;
+      --gold: #ffc857;
+      --emerald: #22e58a;
+      --text: #f3f6fc;
+      --muted: #9aa8c7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--bg-1) 0%, var(--bg-2) 55%, var(--bg-3) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 520px;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .logo-ring {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 2px solid rgba(0, 229, 255, 0.55);
+      box-shadow: 0 0 32px rgba(0, 229, 255, 0.25), 0 0 24px rgba(255, 79, 216, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 28px;
+      letter-spacing: 1px;
+      background-image: linear-gradient(135deg, rgba(0,229,255,0.12), rgba(255,79,216,0.12));
+    }
+    .logo-ring span {
+      background: linear-gradient(135deg, var(--cyan), var(--magenta));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    h1 {
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+    .badges {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid rgba(0, 229, 255, 0.45);
+      background: rgba(0, 229, 255, 0.12);
+      color: var(--cyan);
+    }
+    .badge.unofficial {
+      border-color: rgba(255, 79, 216, 0.5);
+      background: rgba(255, 79, 216, 0.14);
+      color: var(--magenta);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .card h2 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .card p.desc {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+      margin-bottom: 16px;
+    }
+    .changelog {
+      background: rgba(9, 13, 22, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+    }
+    .changelog-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .changelog ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+    .changelog li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--text);
+    }
+    .changelog li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--cyan);
+    }
+    .btn-download {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 20px;
+      border-radius: 16px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 800;
+      color: #090d16;
+      background: linear-gradient(90deg, var(--cyan), #2ee6a8);
+      box-shadow: 0 10px 28px rgba(0, 229, 255, 0.28);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-download:hover { transform: translateY(-1px); opacity: 0.96; }
+    .btn-download:active { transform: translateY(0); }
+    .steps {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .steps strong { color: var(--text); }
+    .footer {
+      text-align: center;
+      margin-top: 16px;
+      font-size: 11.5px;
+      color: #6b7894;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="hero">
+      <div class="logo-ring"><span>VI</span></div>
+      <h1>GTA VI Mapa</h1>
+      <div class="badges">
+        <span class="badge" id="version-badge">Android APK • v1.1.0 (12)</span>
+        <span class="badge unofficial">Projeto não oficial • Leonida</span>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2 id="update-title">Nova atualização do GTA VI Mapa</h2>
+      <p class="desc" id="update-message">
+        Mapa interativo completo de Leonida para Android com locais, veículos, colecionáveis, busca e progresso offline.
+      </p>
+
+      <div class="changelog">
+        <div class="changelog-title">O que há de novo</div>
+        <ul id="changelog-list">
+          <li>Tela de atualização com download e instalação automática no aparelho</li>
+          <li>Correção para os anúncios não sobreporem a tela de atualização</li>
+          <li>Suporte a notificações push OneSignal + Firebase</li>
+          <li>Adicionado Maibatsu '97 Penumbra FF (Carro do Brian) em Vespucci Island</li>
+        </ul>
+      </div>
+
+      <a class="btn-download" id="download-btn" href="https://github.com/Glaycon/lnd-meta-7492/releases/latest/download/gta6-mapa.apk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        <span>Baixar APK para Android</span>
+      </a>
+
+      <div class="steps">
+        <div><strong>1.</strong> Toque em <strong>Baixar APK para Android</strong> acima.</div>
+        <div><strong>2.</strong> Abra o arquivo baixado e permita a instalação de fontes desconhecidas se o Android pedir.</div>
+        <div><strong>3.</strong> Conclua a instalação e explore Leonida.</div>
+      </div>
+    </section>
+
+    <p class="footer">Aplicativo independente criado por fãs. Sem vínculo com a Rockstar Games.</p>
+  </main>
+
+  <script>
+    (async function () {
+      try {
+        const res = await fetch('./config.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return;
+        const cfg = await res.json();
+        if (cfg.latest_version_name || cfg.latest_version_code) {
+          const vName = cfg.latest_version_name || '1.0.0';
+          const vCode = cfg.latest_version_code ? ` (${cfg.latest_version_code})` : '';
+          document.getElementById('version-badge').textContent = `Android APK • v${vName}${vCode}`;
+        }
+        if (cfg.update_title) {
+          document.getElementById('update-title').textContent = cfg.update_title;
+        }
+        if (cfg.update_message) {
+          document.getElementById('update-message').textContent = cfg.update_message;
+        }
+        if (Array.isArray(cfg.changelog) && cfg.changelog.length > 0) {
+          const ul = document.getElementById('changelog-list');
+          ul.innerHTML = '';
+          for (const item of cfg.changelog) {
+            const li = document.createElement('li');
+            li.textContent = item;
+            ul.appendChild(li);
+          }
+        }
+        if (cfg.download_url) {
+          document.getElementById('download-btn').href = cfg.download_url;
+        }
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>
